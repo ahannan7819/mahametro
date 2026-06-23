@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about Maharashtra Metro Rail Corporation Limited (MahaMetro). Connecting Pune and Nagpur with eco-friendly, modern, and high-speed transit systems.">
+    <title>About MahaMetro - Connecting Maharashtra, Transforming Transit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header id="main-header">
+        <div class="container nav-wrapper">
+            <a href="#" class="logo" id="header-logo">
+                <div class="logo-dot"></div>
+                MAHA<span>METRO</span>
+            </a>
+            
+            <button class="mobile-nav-toggle" aria-label="Toggle Navigation" id="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu" id="header-nav-menu">
+                <li><a href="#about" class="nav-link active" id="nav-link-about">About Us</a></li>
+                <li><a href="#projects" class="nav-link" id="nav-link-projects">Metro Projects</a></li>
+                <li><a href="#route-map" class="nav-link" id="nav-link-routes">System Map</a></li>
+                <li><a href="#sustainability" class="nav-link" id="nav-link-sustainability">Sustainability</a></li>
+                <li><a href="#leadership" class="nav-link" id="nav-link-leadership">Board of Directors</a></li>
+                <li><a href="#publications" class="nav-link" id="nav-link-publications">Publications</a></li>
+                <li><a href="#contact" class="nav-btn" id="nav-btn-contact">Contact Info</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero-section">
+            <div class="hero-background"></div>
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="section-tag orange-tag">Maharashtra Metro Rail Corp</span>
+                    <h1 class="hero-title">
+                        <span class="gradient-text">Connecting Communities.</span><br>
+                        <span class="gradient-accent-orange">Empowering Cities.</span>
+                    </h1>
+                    <p class="hero-desc">
+                        MahaMetro is delivering a world-class, energy-efficient, and inclusive rapid transit experience for Nagpur, Pune, and beyond, paving the way for a greener tomorrow.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary" id="hero-btn-explore">Explore Metro Projects</a>
+                        <a href="#about" class="btn btn-secondary" id="hero-btn-learn">Corporate Profile</a>
+                        <button class="btn btn-secondary open-pdf-btn" data-pdf="assets/brochure.pdf" id="hero-btn-booklet">📖 Open Booklet</button>
+                    </div>
+                </div>
+                
+                <div class="hero-visual-wrapper">
+                    <div class="hero-image-card" style="background-image: url('./assets/hero.png');" id="hero-interactive-image">
+                        <div class="hero-image-overlay"></div>
+                        <div class="hero-badge" id="hero-stat-badge">
+                            <div class="badge-icon">🚇</div>
+                            <div class="badge-text">
+                                <h4>150 Million+</h4>
+                                <p>Riders served with 99.9% punctuality</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </section>
+
+        <!-- Corporate Profile (About Us) Section -->
+        <section id="about" class="scroll-reveal">
+            <div class="container">
+                <div style="text-align: center; margin-bottom: 3.5rem;">
+                    <span class="section-tag purple-tag">Corporate Profile</span>
+                    <h2 class="section-title gradient-text" style="margin-bottom: 1.5rem;">About Maha Metro</h2>
+                    <p class="about-lead-text" style="max-width: 950px; margin: 0 auto; color: var(--text-secondary); font-size: 1.1rem; line-height: 1.8; text-align: justify;">
+                        <strong>Maharashtra Metro Rail Corporation Limited (MAHA-METRO)</strong> is a 50:50 jointly owned company of Government of India and Government of Maharashtra.
+                        <br><br>
+                        Welcome to Maha Metro, your gateway to a world-class, energy-efficient metro rail system. Committed to enhancing the quality of urban life, Maha Metro offers safe, reliable, and eco-friendly transportation, connecting communities and promoting sustainable development. Our cutting-edge infrastructure and services are designed to make your journey seamless, comfortable, and convenient. Maha Metro is dedicated to providing an exceptional transit experience while driving progress and innovation across the region.
+                    </p>
+                </div>
+
+                <!-- Vision, Mission & Values Panel with Background Image -->
+                <div class="vision-mission-banner glass-panel" style="background: linear-gradient(rgba(15, 20, 32, 0.9), rgba(15, 20, 32, 0.9)), url('./assets/hero.png'); background-size: cover; background-position: center; padding: 3rem 2rem; border-radius: 24px; margin-bottom: 4rem; border: 1px solid var(--glass-border); box-shadow: var(--shadow-main);">
+                    <div style="text-align: center; max-width: 850px; margin: 0 auto;">
+                        <div class="vision-block" style="margin-bottom: 2.5rem;">
+                            <h4 style="color: var(--orange); font-size: 1.3rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.75rem; font-weight: 700;">Vision</h4>
+                            <p style="font-style: italic; font-size: 1.15rem; color: var(--text-primary); line-height: 1.6; font-family: var(--font-body);">
+                                "To be a world class urban mobility business. Being the leading national player with global presence by 2047."
+                            </p>
+                        </div>
+                        
+                        <div class="mission-block" style="margin-bottom: 3rem;">
+                            <h4 style="color: var(--purple); font-size: 1.3rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.75rem; font-weight: 700;">Mission</h4>
+                            <p style="font-style: italic; font-size: 1.15rem; color: var(--text-primary); line-height: 1.6; font-family: var(--font-body);">
+                                "Creating sustainable growth at scale through strategic partnerships, deployment of emerging technologies and committed workforce to deliver one journey experience to our customer."
+                            </p>
+                        </div>
+
+                        <div class="values-block">
+                            <h4 style="color: var(--aqua); font-size: 1.3rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1.5rem; font-weight: 700;">Values</h4>
+                            <div class="values-table-wrapper" style="overflow-x: auto;">
+                                <table class="values-table">
+                                    <thead>
+                                        <tr>
+                                            <th style="color: var(--orange);">Focus on Results</th>
+                                            <th style="color: var(--purple);">Agility</th>
+                                            <th style="color: var(--aqua);">Reliability</th>
+                                            <th style="color: var(--green);">Respect</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Focus on Demand</td>
+                                            <td>Innovation</td>
+                                            <td>Safety</td>
+                                            <td>Inclusivity</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Value Generation</td>
+                                            <td>Responsiveness</td>
+                                            <td>Transparency</td>
+                                            <td>Integrity</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics Section -->
+        <section class="statistics scroll-reveal" id="statistics-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="glass-panel stat-card" id="stat-card-distance">
+                        <div class="stat-icon">🛤️</div>
+                        <div class="stat-number" data-target="75.6" data-decimal="true" data-suffix=" km">0 km</div>
+                        <div class="stat-label">Operational Network Length</div>
+                    </div>
+                    
+                    <div class="glass-panel stat-card" id="stat-card-stations">
+                        <div class="stat-icon">🏢</div>
+                        <div class="stat-number" data-target="48" data-suffix="+">0</div>
+                        <div class="stat-label">Operational Stations</div>
+                    </div>
+                    
+                    <div class="glass-panel stat-card" id="stat-card-riders">
+                        <div class="stat-icon">👥</div>
+                        <div class="stat-number" data-target="150" data-suffix="M+">0</div>
+                        <div class="stat-label">Happy Commuters Served</div>
+                    </div>
+                    
+                    <div class="glass-panel stat-card" id="stat-card-solar">
+                        <div class="stat-icon">☀️</div>
+                        <div class="stat-number" data-target="65" data-suffix="%">0%</div>
+                        <div class="stat-label">Rooftop Solar Energy Mix</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Metro Projects (Nagpur & Pune Tabs) -->
+        <section id="projects" class="projects scroll-reveal">
+            <div class="container">
+                <div style="text-align: center;">
+                    <span class="section-tag orange-tag">Metro Cities</span>
+                    <h2 class="section-title gradient-text">Pioneering Metro Projects</h2>
+                    <p class="section-subtitle">We design bespoke transit systems that reflect the culture, industrial roots, and requirements of each city.</p>
+                </div>
+
+                <!-- Tab Controller -->
+                <div class="tab-controls" id="project-tabs">
+                    <button class="tab-btn active" data-target="nagpur" id="tab-btn-nagpur">Nagpur Metro</button>
+                    <button class="tab-btn" data-target="pune" id="tab-btn-pune">Pune Metro</button>
+                </div>
+
+                <!-- Nagpur Metro Content -->
+                <div class="tab-content active" id="nagpur-project">
+                    <div class="project-details">
+                        <div class="project-header">
+                            <div class="project-logo-badge nagpur-logo">N</div>
+                            <div class="project-title-meta">
+                                <h3>Nagpur Metro Rail</h3>
+                                <p>Operational since March 2019</p>
+                            </div>
+                        </div>
+                        <p class="project-desc">
+                            Known as the greenest metro system in the country, Nagpur Metro links major areas across the Orange City. It holds a Guinness World Record for the longest double-decker viaduct (3.14 km) carrying both a highway flyover and the metro track.
+                        </p>
+                        
+                        <div class="line-specs">
+                            <div class="line-spec-row">
+                                <div class="line-indicator nagpur-orange-line"></div>
+                                <div class="line-info">
+                                    <h5>Orange Line (North-South Corridor)</h5>
+                                    <p>Automotive Square to Khapri | 22.3 km | 20 Stations</p>
+                                </div>
+                            </div>
+                            
+                            <div class="line-spec-row">
+                                <div class="line-indicator nagpur-aqua-line"></div>
+                                <div class="line-info">
+                                    <h5>Aqua Line (East-West Corridor)</h5>
+                                    <p>Prajapati Nagar to Lokmanya Nagar | 18.6 km | 20 Stations</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-image-showcase">
+                        <div style="background: linear-gradient(135deg, rgba(255, 107, 0, 0.2), rgba(6, 182, 212, 0.2)), url('./assets/nagpur_metro.png'); width:100%; height:100%; background-size:cover; background-position:center;" id="nagpur-showcase-img"></div>
+                    </div>
+                </div>
+
+                <!-- Pune Metro Content -->
+                <div class="tab-content" id="pune-project">
+                    <div class="project-details">
+                        <div class="project-header">
+                            <div class="project-logo-badge pune-logo">P</div>
+                            <div class="project-title-meta">
+                                <h3>Pune Metro Rail</h3>
+                                <p>Operational since March 2022</p>
+                            </div>
+                        </div>
+                        <p class="project-desc">
+                            Pune Metro provides swift, pollution-free transport connecting the cultural capital of Maharashtra. It utilizes unique light-weight aluminum coaches built in India, reducing track wear and energy requirements.
+                        </p>
+                        
+                        <div class="line-specs">
+                            <div class="line-spec-row">
+                                <div class="line-indicator pune-purple-line"></div>
+                                <div class="line-info">
+                                    <h5>Purple Line (PCMC to Swargate)</h5>
+                                    <p>Pimpri Chinchwad to Swargate | 17.4 km | 14 Stations (Underground + Elevated)</p>
+                                </div>
+                            </div>
+                            
+                            <div class="line-spec-row">
+                                <div class="line-indicator pune-aqua-line"></div>
+                                <div class="line-info">
+                                    <h5>Aqua Line (Vanaz to Ramwadi)</h5>
+                                    <p>Vanaz to Ramwadi | 15.7 km | 16 Stations (Elevated)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-image-showcase">
+                        <div style="background: linear-gradient(135deg, rgba(124, 58, 237, 0.25), rgba(6, 182, 212, 0.25)), url('./assets/hero.png'); width:100%; height:100%; background-size:cover; background-position:center; filter: hue-rotate(60deg);" id="pune-showcase-img"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- System Map / Interactive SVG Section -->
+        <section id="route-map" class="route-map-section scroll-reveal">
+            <div class="container">
+                <div style="text-align: center;">
+                    <span class="section-tag purple-tag">Interactive Routes</span>
+                    <h2 class="section-title gradient-text">System Transit Network</h2>
+                    <p class="section-subtitle">Select a line to explore details, key interchange stations, and route progress.</p>
+                </div>
+
+                <div class="glass-panel map-card">
+                    <!-- SVG Transit Map -->
+                    <div class="svg-map-container" id="interactive-map-visual">
+                        <svg viewBox="0 0 700 450" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Definition of glowing elements -->
+                            <defs>
+                                <filter id="glow-orange" x="-20%" y="-20%" width="140%" height="140%">
+                                    <feGaussianBlur stdDeviation="5" result="blur" />
+                                    <feMerge>
+                                        <feMergeNode in="blur" />
+                                        <feMergeNode in="SourceGraphic" />
+                                    </feMerge>
+                                </filter>
+                            </defs>
+
+                            <!-- Background GRID patterns for premium blueprint look -->
+                            <g stroke="#ffffff" stroke-width="0.3" opacity="0.07">
+                                <path d="M 0,50 L 700,50 M 0,100 L 700,100 M 0,150 L 700,150 M 0,200 L 700,200 M 0,250 L 700,250 M 0,300 L 700,300 M 0,350 L 700,350 M 0,400 L 700,400" />
+                                <path d="M 50,0 L 50,450 M 100,0 L 100,450 M 150,0 L 150,450 M 200,0 L 200,450 M 250,0 L 250,450 M 300,0 L 300,450 M 350,0 L 350,450 M 400,0 L 400,450 M 450,0 L 450,450 M 500,0 L 500,450 M 550,0 L 550,450 M 600,0 L 600,450" />
+                            </g>
+
+                            <!-- Nagpur Network (Left side) -->
+                            <text x="60" y="40" fill="#94a3b8" font-size="14" font-weight="700" opacity="0.8">NAGPUR METRO NETWORK</text>
+                            
+                            <!-- Nagpur Orange Line Path -->
+                            <path id="svg-orange-path" d="M 120,60 L 120,380" stroke="#ff6b00" stroke-width="4" stroke-linecap="round" fill="none" class="map-line-path" />
+                            <!-- Nagpur Aqua Line Path -->
+                            <path id="svg-aqua-path" d="M 40,220 L 280,220" stroke="#06b6d4" stroke-width="4" stroke-linecap="round" fill="none" class="map-line-path" />
+
+                            <!-- Nagpur Stations Nodes -->
+                            <g class="station-node" data-route="nagpur-orange">
+                                <circle cx="120" cy="100" r="5" fill="#080b11" stroke="#ff6b00" stroke-width="2" />
+                                <text x="132" y="104" fill="#94a3b8" font-size="10">Automotive Sq.</text>
+                            </g>
+                            <g class="station-node" data-route="nagpur-orange">
+                                <circle cx="120" cy="160" r="5" fill="#080b11" stroke="#ff6b00" stroke-width="2" />
+                                <text x="132" y="164" fill="#94a3b8" font-size="10">Zero Mile Freedom Park</text>
+                            </g>
+                            <!-- Nagpur Interchange -->
+                            <g class="station-node" data-route="nagpur-orange">
+                                <circle cx="120" cy="220" r="7" fill="#ffffff" stroke="#ff6b00" stroke-width="3" />
+                                <text x="132" y="224" fill="#ffffff" font-size="11" font-weight="700">Sitabuldi Interchange</text>
+                            </g>
+                            <g class="station-node" data-route="nagpur-orange">
+                                <circle cx="120" cy="300" r="5" fill="#080b11" stroke="#ff6b00" stroke-width="2" />
+                                <text x="132" y="304" fill="#94a3b8" font-size="10">Airport</text>
+                            </g>
+                            <g class="station-node" data-route="nagpur-orange">
+                                <circle cx="120" cy="350" r="5" fill="#080b11" stroke="#ff6b00" stroke-width="2" />
+                                <text x="132" y="354" fill="#94a3b8" font-size="10">Khapri Terminal</text>
+                            </g>
+
+                            <!-- Nagpur Aqua Stations -->
+                            <g class="station-node" data-route="nagpur-aqua">
+                                <circle cx="60" cy="220" r="5" fill="#080b11" stroke="#06b6d4" stroke-width="2" />
+                                <text x="60" y="242" fill="#94a3b8" font-size="10" text-anchor="middle">Lokmanya Nagar</text>
+                            </g>
+                            <g class="station-node" data-route="nagpur-aqua">
+                                <circle cx="180" cy="220" r="5" fill="#080b11" stroke="#06b6d4" stroke-width="2" />
+                                <text x="180" y="242" fill="#94a3b8" font-size="10" text-anchor="middle">Subhash Nagar</text>
+                            </g>
+                            <g class="station-node" data-route="nagpur-aqua">
+                                <circle cx="250" cy="220" r="5" fill="#080b11" stroke="#06b6d4" stroke-width="2" />
+                                <text x="250" y="242" fill="#94a3b8" font-size="10" text-anchor="middle">Prajapati Nagar</text>
+                            </g>
+
+                            <!-- Pune Network (Right side) -->
+                            <text x="460" y="40" fill="#94a3b8" font-size="14" font-weight="700" opacity="0.8">PUNE METRO NETWORK</text>
+
+                            <!-- Pune Purple Line Path -->
+                            <path id="svg-purple-path" d="M 520,60 L 520,380" stroke="#7c3aed" stroke-width="4" stroke-linecap="round" fill="none" class="map-line-path" />
+                            <!-- Pune Aqua Line Path -->
+                            <path id="svg-pune-aqua-path" d="M 400,260 L 660,260" stroke="#06b6d4" stroke-width="4" stroke-linecap="round" fill="none" class="map-line-path" />
+
+                            <!-- Pune Purple Stations -->
+                            <g class="station-node" data-route="pune-purple">
+                                <circle cx="520" cy="90" r="5" fill="#080b11" stroke="#7c3aed" stroke-width="2" />
+                                <text x="532" y="94" fill="#94a3b8" font-size="10">PCMC Terminal</text>
+                            </g>
+                            <g class="station-node" data-route="pune-purple">
+                                <circle cx="520" cy="170" r="5" fill="#080b11" stroke="#7c3aed" stroke-width="2" />
+                                <text x="532" y="174" fill="#94a3b8" font-size="10">Shivaji Nagar</text>
+                            </g>
+                            <!-- Pune Interchange -->
+                            <g class="station-node" data-route="pune-purple">
+                                <circle cx="520" cy="260" r="7" fill="#ffffff" stroke="#7c3aed" stroke-width="3" />
+                                <text x="532" y="264" fill="#ffffff" font-size="11" font-weight="700">District Court Interchange</text>
+                            </g>
+                            <g class="station-node" data-route="pune-purple">
+                                <circle cx="520" cy="340" r="5" fill="#080b11" stroke="#7c3aed" stroke-width="2" />
+                                <text x="532" y="344" fill="#94a3b8" font-size="10">Swargate Terminal</text>
+                            </g>
+
+                            <!-- Pune Aqua Stations -->
+                            <g class="station-node" data-route="pune-aqua">
+                                <circle cx="430" cy="260" r="5" fill="#080b11" stroke="#06b6d4" stroke-width="2" />
+                                <text x="430" y="282" fill="#94a3b8" font-size="10" text-anchor="middle">Vanaz</text>
+                            </g>
+                            <g class="station-node" data-route="pune-aqua">
+                                <circle cx="475" cy="260" r="5" fill="#080b11" stroke="#06b6d4" stroke-width="2" />
+                                <text x="475" y="282" fill="#94a3b8" font-size="10" text-anchor="middle">Deccan Gymkhana</text>
+                            </g>
+                            <g class="station-node" data-route="pune-aqua">
+                                <circle cx="580" cy="260" r="5" fill="#080b11" stroke="#06b6d4" stroke-width="2" />
+                                <text x="580" y="282" fill="#94a3b8" font-size="10" text-anchor="middle">Yerawada</text>
+                            </g>
+                            <g class="station-node" data-route="pune-aqua">
+                                <circle cx="630" cy="260" r="5" fill="#080b11" stroke="#06b6d4" stroke-width="2" />
+                                <text x="630" y="282" fill="#94a3b8" font-size="10" text-anchor="middle">Ramwadi</text>
+                            </g>
+
+                            <!-- Real-time Train Indicator Circle -->
+                            <circle id="map-train" cx="120" cy="100" r="7" fill="#ff6b00" class="train-indicator" stroke="#ffffff" stroke-width="2" />
+                        </svg>
+                    </div>
+
+                    <!-- Side Info Panel -->
+                    <div class="route-desc-panel" id="route-desc-panel-container">
+                        <h3 id="route-desc-title" class="gradient-text" style="transition: opacity 0.2s;">Nagpur Metro - Orange Line</h3>
+                        <p id="route-desc-body" style="transition: opacity 0.2s;">
+                            Spanning from Khapri to Automotive Square, the Orange Line runs through the heart of Nagpur. It provides convenient transit for major commercial districts.
+                        </p>
+                        
+                        <ul id="route-details-list" class="footer-links" style="list-style-type: none; padding-left: 0; transition: opacity 0.2s; margin-bottom: 2rem;">
+                            <!-- Injected by Javascript -->
+                        </ul>
+
+                        <div class="station-selector" id="metro-line-selector">
+                            <button class="selector-btn active" data-route="nagpur-orange" id="sel-btn-nagpur-orange">
+                                <span class="selector-color-dot" style="background-color: var(--orange);"></span>
+                                <div class="selector-info">
+                                    <h5>Nagpur Orange Line</h5>
+                                    <p>North-South Corridor</p>
+                                </div>
+                            </button>
+                            
+                            <button class="selector-btn" data-route="nagpur-aqua" id="sel-btn-nagpur-aqua">
+                                <span class="selector-color-dot" style="background-color: var(--aqua);"></span>
+                                <div class="selector-info">
+                                    <h5>Nagpur Aqua Line</h5>
+                                    <p>East-West Corridor</p>
+                                </div>
+                            </button>
+                            
+                            <button class="selector-btn" data-route="pune-purple" id="sel-btn-pune-purple">
+                                <span class="selector-color-dot" style="background-color: var(--purple);"></span>
+                                <div class="selector-info">
+                                    <h5>Pune Purple Line</h5>
+                                    <p>PCMC to Swargate</p>
+                                </div>
+                            </button>
+                            
+                            <button class="selector-btn" data-route="pune-aqua" id="sel-btn-pune-aqua">
+                                <span class="selector-color-dot" style="background-color: var(--aqua);"></span>
+                                <div class="selector-info">
+                                    <h5>Pune Aqua Line</h5>
+                                    <p>Vanaz to Ramwadi</p>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sustainability Section -->
+        <section id="sustainability" class="sustainability scroll-reveal">
+            <div class="container sustainability-grid">
+                <div class="sustainability-info">
+                    <span class="section-tag orange-tag" style="background-color: rgba(16, 185, 129, 0.1); color: var(--green); border-color: rgba(16, 185, 129, 0.2);">Green Transit</span>
+                    <h2 class="section-title gradient-text">Pioneering Eco-Friendly Transit</h2>
+                    <p class="section-subtitle" style="margin-bottom: 2rem;">MahaMetro commits to sustainability, incorporating solar generation, rain harvesting, and green buildings into our transit model.</p>
+                    
+                    <div class="sustainability-features">
+                        <div class="glass-panel sus-card" id="sus-card-solar">
+                            <div class="sus-icon">☀️</div>
+                            <div class="sus-text">
+                                <h4>Solar Integrated Stations</h4>
+                                <p>Over 60% of daily operations energy is harvested directly from rooftop solar arrays, eliminating metric tons of carbon emissions.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="glass-panel sus-card" id="sus-card-water">
+                            <div class="sus-icon">💧</div>
+                            <div class="sus-text">
+                                <h4>Water Harvesting & Bio-Digesters</h4>
+                                <p>Stations use advanced rainwater harvesting systems and eco-friendly bio-digesters to recycle 100% of station wastewater.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="glass-panel sus-card" id="sus-card-biodiversity">
+                            <div class="sus-icon">🌳</div>
+                            <div class="sus-text">
+                                <h4>Urban Biodiversity</h4>
+                                <p>We maintain thousands of trees and vertical gardens on viaduct pillars, contributing to active urban dust filtration.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sustainability-visual" id="sustainability-glow-visual">
+                    <div class="solar-glow-ring"></div>
+                    <div class="solar-graphic">
+                        <div class="solar-graphic-inner">🍃</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Board of Directors Section -->
+        <section id="leadership" class="leadership scroll-reveal">
+            <div class="container">
+                <div style="text-align: center; margin-bottom: 3.5rem;">
+                    <span class="section-tag purple-tag">Board of Directors</span>
+                    <h2 class="section-title gradient-text" style="margin-bottom: 1.5rem;">Board of Directors</h2>
+                    <p class="section-subtitle" style="margin: 0 auto; text-align: center;">Members of the Board of Directors representing the Government of India, Government of Maharashtra, and Functional Directors.</p>
+                </div>
+
+                <div class="directors-table-wrapper glass-panel" style="padding: 2rem; border-radius: 20px; overflow-x: auto; border: 1px solid var(--glass-border); box-shadow: var(--shadow-main);">
+                    <table class="directors-table" style="width: 100%; border-collapse: collapse; text-align: left;">
+                        <thead>
+                            <tr style="border-bottom: 2px solid var(--glass-border); color: var(--text-primary);">
+                                <th style="padding: 1.25rem 1rem; width: 80px; font-weight: 700; text-transform: uppercase; font-size: 0.9rem; letter-spacing: 0.05em;">Sr. No.</th>
+                                <th style="padding: 1.25rem 1rem; font-weight: 700; text-transform: uppercase; font-size: 0.9rem; letter-spacing: 0.05em;">Name & Details</th>
+                                <th style="padding: 1.25rem 1rem; width: 260px; font-weight: 700; text-transform: uppercase; font-size: 0.9rem; letter-spacing: 0.05em;">Nominated By</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td style="padding: 1.25rem 1rem; color: var(--text-secondary); font-weight: 600;">1</td>
+                                <td style="padding: 1.25rem 1rem;">
+                                    <div class="director-name">SHRI SRINIVAS KATIKITHALA, IAS</div>
+                                    <div class="director-designation">Chairman, MahaMetro &amp; Secretary, Ministry of Housing &amp; Urban Affairs</div>
+                                    <div class="director-address">New Delhi - 110011</div>
+                                </td>
+                                <td style="padding: 1.25rem 1rem; vertical-align: middle;">
+                                    <span class="director-nomination nom-goi">Govt of India</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 1.25rem 1rem; color: var(--text-secondary); font-weight: 600;">2</td>
+                                <td style="padding: 1.25rem 1rem;">
+                                    <div class="director-name">SHRI SHRAVAN HARDIKAR, IAS</div>
+                                    <div class="director-designation">Managing Director, MahaMetro</div>
+                                    <div class="director-address">"Metro Bhawan", East Highcourt Road (VIP Road), in front of Dr. Babasaheb Ambedkar College, near Dikshabhoomi, Nagpur - 440010</div>
+                                </td>
+                                <td style="padding: 1.25rem 1rem; vertical-align: middle;">
+                                    <span class="director-nomination nom-gom">Govt of Maharashtra</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 1.25rem 1rem; color: var(--text-secondary); font-weight: 600;">3</td>
+                                <td style="padding: 1.25rem 1rem;">
+                                    <div class="director-name">SHRI JAIDEEP</div>
+                                    <div class="director-designation">Director, MahaMetro &amp; OSD (UT), Ministry of Housing &amp; Urban Affairs</div>
+                                    <div class="director-address">New Delhi - 110011</div>
+                                </td>
+                                <td style="padding: 1.25rem 1rem; vertical-align: middle;">
+                                    <span class="director-nomination nom-goi">Govt of India</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 1.25rem 1rem; color: var(--text-secondary); font-weight: 600;">4</td>
+                                <td style="padding: 1.25rem 1rem;">
+                                    <div class="director-name">SMT. ROOPA MISHRA, IAS</div>
+                                    <div class="director-designation">Director, MahaMetro &amp; Joint Secretary &amp; National Mission Director (SBM), Ministry of Housing &amp; Urban Affairs</div>
+                                    <div class="director-address">New Delhi - 110011</div>
+                                </td>
+                                <td style="padding: 1.25rem 1rem; vertical-align: middle;">
+                                    <span class="director-nomination nom-goi">Govt of India</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 1.25rem 1rem; color: var(--text-secondary); font-weight: 600;">5</td>
+                                <td style="padding: 1.25rem 1rem;">
+                                    <div class="director-name">SMT. ISHA, IAS</div>
+                                    <div class="director-designation">Director, MahaMetro &amp; Joint Secretary (NULM, PM SVANidhi &amp; AMRUT), Ministry of Housing &amp; Urban Affairs</div>
+                                    <div class="director-address">New Delhi - 110001</div>
+                                </td>
+                                <td style="padding: 1.25rem 1rem; vertical-align: middle;">
+                                    <span class="director-nomination nom-goi">Govt of India</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 1.25rem 1rem; color: var(--text-secondary); font-weight: 600;">6</td>
+                                <td style="padding: 1.25rem 1rem;">
+                                    <div class="director-name">SHRI PRAVEER KUMAR</div>
+                                    <div class="director-designation">Director, MahaMetro &amp; Joint Secretary (NUDM), Ministry of Housing &amp; Urban Affairs</div>
+                                    <div class="director-address">New Delhi - 110001</div>
+                                </td>
+                                <td style="padding: 1.25rem 1rem; vertical-align: middle;">
+                                    <span class="director-nomination nom-goi">Govt of India</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 1.25rem 1rem; color: var(--text-secondary); font-weight: 600;">7</td>
+                                <td style="padding: 1.25rem 1rem;">
+                                    <div class="director-name">SHRI O. P. GUPTA, IAS</div>
+                                    <div class="director-designation">Director, MahaMetro &amp; Additional Chief Secretary, Finance, Govt. of Maharashtra</div>
+                                    <div class="director-address">Mantralaya, Mumbai - 400 032</div>
+                                </td>
+                                <td style="padding: 1.25rem 1rem; vertical-align: middle;">
+                                    <span class="director-nomination nom-gom">Govt of Maharashtra</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 1.25rem 1rem; color: var(--text-secondary); font-weight: 600;">8</td>
+                                <td style="padding: 1.25rem 1rem;">
+                                    <div class="director-name">SHRI ASEEM KUMAR GUPTA, IAS</div>
+                                    <div class="director-designation">Director, MahaMetro &amp; Additional Chief Secretary (UD-1), Urban Development Department, Govt. of Maharashtra</div>
+                                    <div class="director-address">Mantralaya, Mumbai - 400 032</div>
+                                </td>
+                                <td style="padding: 1.25rem 1rem; vertical-align: middle;">
+                                    <span class="director-nomination nom-gom">Govt of Maharashtra</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 1.25rem 1rem; color: var(--text-secondary); font-weight: 600;">9</td>
+                                <td style="padding: 1.25rem 1rem;">
+                                    <div class="director-name">SHRI NAVAL KISHORE RAM, IAS</div>
+                                    <div class="director-designation">Director, MahaMetro &amp; Municipal Commissioner, Pune Municipal Corporation (PMC)</div>
+                                    <div class="director-address">Shivaji Nagar, Pune - 411 005</div>
+                                </td>
+                                <td style="padding: 1.25rem 1rem; vertical-align: middle;">
+                                    <span class="director-nomination nom-gom">Govt of Maharashtra</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 1.25rem 1rem; color: var(--text-secondary); font-weight: 600;">10</td>
+                                <td style="padding: 1.25rem 1rem;">
+                                    <div class="director-name">DR. VIPIN ITANKAR, IAS</div>
+                                    <div class="director-designation">Director, MahaMetro &amp; Municipal Commissioner, Nagpur Municipal Corporation (NMC)</div>
+                                    <div class="director-address">Civil Lines, Nagpur - 440 001</div>
+                                </td>
+                                <td style="padding: 1.25rem 1rem; vertical-align: middle;">
+                                    <span class="director-nomination nom-gom">Govt of Maharashtra</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 1.25rem 1rem; color: var(--text-secondary); font-weight: 600;">11</td>
+                                <td style="padding: 1.25rem 1rem;">
+                                    <div class="director-name">SHRI SANJAY MEENA</div>
+                                    <div class="director-designation">Permanent Invitee, MahaMetro &amp; Chairman, Nagpur Improvement Trust (NIT)</div>
+                                    <div class="director-address">Nagpur</div>
+                                </td>
+                                <td style="padding: 1.25rem 1rem; vertical-align: middle;">
+                                    <span class="director-nomination nom-invitee">Permanent Invitee</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 1.25rem 1rem; color: var(--text-secondary); font-weight: 600;">12</td>
+                                <td style="padding: 1.25rem 1rem;">
+                                    <div class="director-name">SHRI SAURABH RAO</div>
+                                    <div class="director-designation">Permanent Invitee, MahaMetro &amp; Municipal Commissioner, Thane Municipal Corporation (TMC)</div>
+                                    <div class="director-address">Thane</div>
+                                </td>
+                                <td style="padding: 1.25rem 1rem; vertical-align: middle;">
+                                    <span class="director-nomination nom-invitee">Permanent Invitee</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 1.25rem 1rem; color: var(--text-secondary); font-weight: 600;">13</td>
+                                <td style="padding: 1.25rem 1rem;">
+                                    <div class="director-name">SHRI ATUL GADGIL</div>
+                                    <div class="director-designation">Director (Works), MahaMetro</div>
+                                    <div class="director-address">Civil Court Metro Station, Nyaymurti Ranade Path, Pune - 411 005</div>
+                                </td>
+                                <td style="padding: 1.25rem 1rem; vertical-align: middle;">
+                                    <span class="director-nomination nom-functional">Functional Director</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 1.25rem 1rem; color: var(--text-secondary); font-weight: 600;">14</td>
+                                <td style="padding: 1.25rem 1rem;">
+                                    <div class="director-name">SHRI VINOD K. AGRAWAL</div>
+                                    <div class="director-designation">Director (Systems &amp; Operations), MahaMetro</div>
+                                    <div class="director-address">Civil Court Metro Station, Nyaymurti Ranade Path, Pune - 411 005</div>
+                                </td>
+                                <td style="padding: 1.25rem 1rem; vertical-align: middle;">
+                                    <span class="director-nomination nom-functional">Functional Director</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 1.25rem 1rem; color: var(--text-secondary); font-weight: 600;">15</td>
+                                <td style="padding: 1.25rem 1rem;">
+                                    <div class="director-name">SHRI ANILKUMAR KOKATE</div>
+                                    <div class="director-designation">Director (Strategic Planning), MahaMetro</div>
+                                    <div class="director-address">"Metro Bhawan", East Highcourt Road (VIP Road), in front of Dr. Babasaheb Ambedkar College, near Dikshabhoomi, Nagpur - 440 010</div>
+                                </td>
+                                <td style="padding: 1.25rem 1rem; vertical-align: middle;">
+                                    <span class="director-nomination nom-functional">Functional Director</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 1.25rem 1rem; color: var(--text-secondary); font-weight: 600;">16</td>
+                                <td style="padding: 1.25rem 1rem;">
+                                    <div class="director-name">SHRI HARENDRA PANDEY</div>
+                                    <div class="director-designation">Director (Finance), MahaMetro</div>
+                                    <div class="director-address">"Metro Bhawan", East Highcourt Road (VIP Road), in front of Dr. Babasaheb Ambedkar College, near Dikshabhoomi, Nagpur - 440 010</div>
+                                </td>
+                                <td style="padding: 1.25rem 1rem; vertical-align: middle;">
+                                    <span class="director-nomination nom-functional">Functional Director</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 1.25rem 1rem; color: var(--text-secondary); font-weight: 600;">17</td>
+                                <td style="padding: 1.25rem 1rem;">
+                                    <div class="director-name">SHRI RAJEEV TYAGI</div>
+                                    <div class="director-designation">Director (Project), MahaMetro</div>
+                                    <div class="director-address">"Metro Bhawan", East Highcourt Road (VIP Road), in front of Dr. Babasaheb Ambedkar College, near Dikshabhoomi, Nagpur - 440 010</div>
+                                </td>
+                                <td style="padding: 1.25rem 1rem; vertical-align: middle;">
+                                    <span class="director-nomination nom-functional">Functional Director</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Publications / Reports Section -->
+        <section id="publications" class="publications scroll-reveal">
+            <div class="container">
+                <div style="text-align: center;">
+                    <span class="section-tag orange-tag">Publications</span>
+                    <h2 class="section-title gradient-text">Corporate Publications & Reports</h2>
+                    <p class="section-subtitle">Read our annual reports, corporate brochures, and system highlights in our interactive digital bookshelf.</p>
+                </div>
+
+                <div class="publications-grid">
+                    <div class="glass-panel publication-card" id="pub-card-brochure">
+                        <div class="pub-badge">Annual Brochure</div>
+                        <div class="pub-thumbnail">
+                            <div class="pub-cover-overlay">
+                                <button class="btn btn-primary open-pdf-btn" data-pdf="assets/brochure.pdf" id="open-brochure-btn">Open Interactive Booklet</button>
+                            </div>
+                            <span class="pub-icon">📖</span>
+                        </div>
+                        <div class="pub-details">
+                            <h4>MahaMetro Corporate Booklet</h4>
+                            <p>Explore the complete overview of Nagpur & Pune Metro systems, financial summaries, green milestones, and upcoming corridors.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer & Contact -->
+    <footer id="contact">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="#" class="logo">
+                    <div class="logo-dot"></div>
+                    MAHA<span>METRO</span>
+                </a>
+                <p>Delivering sustainable, fast, and modern rail transit networks connecting Pune and Nagpur cities.</p>
+                <div class="social-links" id="footer-social-media">
+                    <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+                    <a href="#" class="social-link" aria-label="Facebook">f</a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+                    <a href="#" class="social-link" aria-label="YouTube">▶</a>
+                </div>
+            </div>
+            
+            <div class="footer-links-group">
+                <h4>Quick Navigation</h4>
+                <ul class="footer-links" id="footer-links-list">
+                    <li><a href="#about">About Corporate Profile</a></li>
+                    <li><a href="#projects">Metro Projects</a></li>
+                    <li><a href="#route-map">Interactive Route Maps</a></li>
+                    <li><a href="#sustainability">Green Initiatives</a></li>
+                    <li><a href="#leadership">Board of Directors</a></li>
+                    <li><a href="#publications">Publications &amp; Reports</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-group">
+                <h4>Corporate Offices</h4>
+                <div class="footer-contact-info" id="footer-contact-info-list">
+                    <div class="contact-row">
+                        <span class="contact-icon">📍</span>
+                        <p>Metro House, 28/2 Anand Nagar, Karve Road, Pune, Maharashtra 411004</p>
+                    </div>
+                    <div class="contact-row">
+                        <span class="contact-icon">📍</span>
+                        <p>Metro Bhawan, Vipin Gupta Marg, Nagpur, Maharashtra 440001</p>
+                    </div>
+                    <div class="contact-row">
+                        <span class="contact-icon">✉️</span>
+                        <p>info@mahametro.org</p>
+                    </div>
+                    <div class="contact-row">
+                        <span class="contact-icon">📞</span>
+                        <p>+91 (712) 2554780</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Maharashtra Metro Rail Corporation Limited. All rights reserved.</p>
+            <p>Developed with modern Vanilla Stack.</p>
+        </div>
+    </footer>
+
+    <!-- Fullscreen PDF Flipbook Viewer Modal -->
+    <div class="pdf-viewer-modal" id="pdf-viewer-modal">
+        <!-- Top Toolbar -->
+        <div class="pdf-top-bar">
+            <a href="#" class="pdf-logo">
+                <div class="logo-dot"></div>
+                MAHA<span>METRO</span> &nbsp;|&nbsp; <span class="doc-title-label">Brochure</span>
+            </a>
+            <div class="pdf-search-wrapper">
+                <input type="text" id="pdf-search-input" placeholder="Search document..." aria-label="Search pages">
+                <span class="pdf-search-icon">🔍</span>
+            </div>
+            <button class="pdf-close-btn" id="pdf-close-btn" aria-label="Close Viewer">&times;</button>
+        </div>
+
+        <!-- Main Flipbook Area -->
+        <div class="pdf-main-area" id="pdf-main-area">
+            <button class="pdf-nav-arrow arrow-left" id="pdf-prev-arrow" aria-label="Previous Page">&#9001;</button>
+            
+            <div class="pdf-booklet-container" id="pdf-booklet-container">
+                <div class="pdf-page-wrapper left-page">
+                    <canvas id="pdf-canvas-left"></canvas>
+                </div>
+                <div class="pdf-page-wrapper right-page">
+                    <canvas id="pdf-canvas-right"></canvas>
+                </div>
+            </div>
+
+            <button class="pdf-nav-arrow arrow-right" id="pdf-next-arrow" aria-label="Next Page">&#9002;</button>
+        </div>
+
+        <!-- Bottom Toolbar -->
+        <div class="pdf-bottom-bar">
+            <!-- Left Group Controls -->
+            <div class="pdf-control-group group-left">
+                <button class="pdf-control-btn" id="pdf-zoom-out" title="Zoom Out">🔍−</button>
+                <button class="pdf-control-btn" id="pdf-zoom-in" title="Zoom In">🔍+</button>
+                <button class="pdf-control-btn" id="pdf-thumbnails" title="Toggle Thumbnails">㗊</button>
+                <button class="pdf-control-btn" id="pdf-autoplay" title="Auto Play">▶</button>
+                <button class="pdf-control-btn" id="pdf-sound" title="Sound Effect">🔊</button>
+            </div>
+
+            <!-- Center Group Navigation -->
+            <div class="pdf-control-group group-center">
+                <button class="pdf-control-btn" id="pdf-rotate" title="Rotate Page">↻</button>
+                <button class="pdf-control-btn" id="pdf-first" title="First Page">|◀</button>
+                <button class="pdf-control-btn" id="pdf-prev" title="Previous Page">◀</button>
+                
+                <div class="pdf-page-number-display">
+                    <input type="text" id="pdf-page-input" value="1/1" title="Go to page">
+                </div>
+
+                <button class="pdf-control-btn" id="pdf-next" title="Next Page">▶</button>
+                <button class="pdf-control-btn" id="pdf-last" title="Last Page">▶|</button>
+                <button class="pdf-control-btn" id="pdf-share" title="Share Link">📤</button>
+            </div>
+
+            <!-- Right Group Extras -->
+            <div class="pdf-control-group group-right">
+                <button class="pdf-control-btn" id="pdf-fullscreen" title="Toggle Fullscreen">⛶</button>
+                <button class="pdf-control-btn" id="pdf-email" title="Email Document">✉</button>
+                <button class="pdf-control-btn" id="pdf-text-select" title="Toggle Text Selection">T</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Load PDF.js from CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script>
+        // Configure pdfjs-dist worker URL
+        pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+    </script>
+    <script src="app.js"></script>
+</body>
+</html>
