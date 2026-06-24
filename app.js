@@ -406,7 +406,7 @@ document.addEventListener('DOMContentLoaded', () => {
         setTimeout(() => {
             leftCanvas.classList.remove('page-flip-left');
             rightCanvas.classList.remove('page-flip-right');
-        }, 500);
+        }, 1000);
 
         playFlipSound();
 

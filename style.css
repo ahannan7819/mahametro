@@ -1743,11 +1743,11 @@ footer {
 
 /* Page flip simulation animation triggers */
 .page-flip-left {
-    animation: flipLeft 0.5s forwards cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    animation: flipLeft 1.0s forwards cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 
 .page-flip-right {
-    animation: flipRight 0.5s forwards cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    animation: flipRight 1.0s forwards cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 
 @keyframes flipLeft {
