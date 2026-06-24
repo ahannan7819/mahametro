@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Learn about Maharashtra Metro Rail Corporation Limited (MahaMetro). Connecting Pune and Nagpur with eco-friendly, modern, and high-speed transit systems.">
     <title>About MahaMetro - Connecting Maharashtra, Transforming Transit</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 
@@ -29,7 +29,7 @@
                 <li><a href="#route-map" class="nav-link" id="nav-link-routes">System Map</a></li>
                 <li><a href="#sustainability" class="nav-link" id="nav-link-sustainability">Sustainability</a></li>
                 <li><a href="#leadership" class="nav-link" id="nav-link-leadership">Board of Directors</a></li>
-                <li><a href="#publications" class="nav-link" id="nav-link-publications">Publications</a></li>
+                <li><a href="#booklet-section" class="nav-link" id="nav-link-booklet">Corporate Booklet</a></li>
                 <li><a href="#contact" class="nav-btn" id="nav-btn-contact">Contact Info</a></li>
             </ul>
         </div>
@@ -70,6 +70,82 @@
                 </div>
             </div>
             
+        </section>
+
+        <!-- Booklet Section (Embedded PDF Booklet) -->
+        <section id="booklet-section" class="scroll-reveal" style="padding: 4rem 0; background: var(--bg-secondary); border-top: 1px solid var(--glass-border); border-bottom: 1px solid var(--glass-border);">
+            <div class="container">
+                <div style="text-align: center; margin-bottom: 2.5rem;">
+                    <span class="section-tag orange-tag">Interactive Publication</span>
+                    <h2 class="section-title gradient-text" style="margin-bottom: 1.5rem;">MahaMetro Corporate Booklet</h2>
+                    <p class="section-subtitle" style="margin-top: 0.5rem; color: var(--text-secondary); max-width: 700px; margin-left: auto; margin-right: auto; line-height: 1.6;">Browse through our official corporate overview brochure directly on this page. Scroll through pages, zoom, or search key transit terms inside.</p>
+                </div>
+                
+                <!-- Embedded Booklet Area -->
+                <div class="pdf-viewer-modal" id="pdf-viewer-modal">
+                    <!-- Top Toolbar -->
+                    <div class="pdf-top-bar">
+                        <div class="pdf-logo">
+                            <div class="logo-dot"></div>
+                            MAHA<span>METRO</span> &nbsp;|&nbsp; <span class="doc-title-label">Brochure</span>
+                        </div>
+                        <div class="pdf-search-wrapper">
+                            <input type="text" id="pdf-search-input" placeholder="Search document..." aria-label="Search pages">
+                            <span class="pdf-search-icon">🔍</span>
+                        </div>
+                    </div>
+
+                    <!-- Main Flipbook Area -->
+                    <div class="pdf-main-area" id="pdf-main-area">
+                        <button class="pdf-nav-arrow arrow-left" id="pdf-prev-arrow" aria-label="Previous Page">&#9001;</button>
+                        
+                        <div class="pdf-booklet-container" id="pdf-booklet-container">
+                            <div class="pdf-page-wrapper left-page">
+                                <canvas id="pdf-canvas-left"></canvas>
+                            </div>
+                            <div class="pdf-page-wrapper right-page">
+                                <canvas id="pdf-canvas-right"></canvas>
+                            </div>
+                        </div>
+
+                        <button class="pdf-nav-arrow arrow-right" id="pdf-next-arrow" aria-label="Next Page">&#9002;</button>
+                    </div>
+
+                    <!-- Bottom Toolbar -->
+                    <div class="pdf-bottom-bar">
+                        <!-- Left Group Controls -->
+                        <div class="pdf-control-group group-left">
+                            <button class="pdf-control-btn" id="pdf-zoom-out" title="Zoom Out">🔍−</button>
+                            <button class="pdf-control-btn" id="pdf-zoom-in" title="Zoom In">🔍+</button>
+                            <button class="pdf-control-btn" id="pdf-thumbnails" title="Toggle Thumbnails">㗊</button>
+                            <button class="pdf-control-btn" id="pdf-autoplay" title="Auto Play">▶</button>
+                            <button class="pdf-control-btn" id="pdf-sound" title="Sound Effect">🔊</button>
+                        </div>
+
+                        <!-- Center Group Navigation -->
+                        <div class="pdf-control-group group-center">
+                            <button class="pdf-control-btn" id="pdf-rotate" title="Rotate Page">↻</button>
+                            <button class="pdf-control-btn" id="pdf-first" title="First Page">|◀</button>
+                            <button class="pdf-control-btn" id="pdf-prev" title="Previous Page">◀</button>
+                            
+                            <div class="pdf-page-number-display">
+                                <input type="text" id="pdf-page-input" value="1/1" title="Go to page">
+                            </div>
+
+                            <button class="pdf-control-btn" id="pdf-next" title="Next Page">▶</button>
+                            <button class="pdf-control-btn" id="pdf-last" title="Last Page">▶|</button>
+                            <button class="pdf-control-btn" id="pdf-share" title="Share Link">📤</button>
+                        </div>
+
+                        <!-- Right Group Extras -->
+                        <div class="pdf-control-group group-right">
+                            <button class="pdf-control-btn" id="pdf-fullscreen" title="Toggle Fullscreen">⛶</button>
+                            <button class="pdf-control-btn" id="pdf-email" title="Email Document">✉</button>
+                            <button class="pdf-control-btn" id="pdf-text-select" title="Toggle Text Selection">T</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <!-- Corporate Profile (About Us) Section -->
@@ -690,32 +766,7 @@
             </div>
         </section>
 
-        <!-- Publications / Reports Section -->
-        <section id="publications" class="publications scroll-reveal">
-            <div class="container">
-                <div style="text-align: center;">
-                    <span class="section-tag orange-tag">Publications</span>
-                    <h2 class="section-title gradient-text">Corporate Publications & Reports</h2>
-                    <p class="section-subtitle">Read our annual reports, corporate brochures, and system highlights in our interactive digital bookshelf.</p>
-                </div>
 
-                <div class="publications-grid">
-                    <div class="glass-panel publication-card" id="pub-card-brochure">
-                        <div class="pub-badge">Annual Brochure</div>
-                        <div class="pub-thumbnail">
-                            <div class="pub-cover-overlay">
-                                <button class="btn btn-primary open-pdf-btn" data-pdf="assets/brochure.pdf" id="open-brochure-btn">Open Interactive Booklet</button>
-                            </div>
-                            <span class="pub-icon">📖</span>
-                        </div>
-                        <div class="pub-details">
-                            <h4>MahaMetro Corporate Booklet</h4>
-                            <p>Explore the complete overview of Nagpur & Pune Metro systems, financial summaries, green milestones, and upcoming corridors.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
     </main>
 
     <!-- Footer & Contact -->
@@ -743,7 +794,7 @@
                     <li><a href="#route-map">Interactive Route Maps</a></li>
                     <li><a href="#sustainability">Green Initiatives</a></li>
                     <li><a href="#leadership">Board of Directors</a></li>
-                    <li><a href="#publications">Publications &amp; Reports</a></li>
+                    <li><a href="#booklet-section">Corporate Booklet</a></li>
                 </ul>
             </div>
 
@@ -776,71 +827,7 @@
         </div>
     </footer>
 
-    <!-- Fullscreen PDF Flipbook Viewer Modal -->
-    <div class="pdf-viewer-modal" id="pdf-viewer-modal">
-        <!-- Top Toolbar -->
-        <div class="pdf-top-bar">
-            <a href="#" class="pdf-logo">
-                <div class="logo-dot"></div>
-                MAHA<span>METRO</span> &nbsp;|&nbsp; <span class="doc-title-label">Brochure</span>
-            </a>
-            <div class="pdf-search-wrapper">
-                <input type="text" id="pdf-search-input" placeholder="Search document..." aria-label="Search pages">
-                <span class="pdf-search-icon">🔍</span>
-            </div>
-            <button class="pdf-close-btn" id="pdf-close-btn" aria-label="Close Viewer">&times;</button>
-        </div>
 
-        <!-- Main Flipbook Area -->
-        <div class="pdf-main-area" id="pdf-main-area">
-            <button class="pdf-nav-arrow arrow-left" id="pdf-prev-arrow" aria-label="Previous Page">&#9001;</button>
-            
-            <div class="pdf-booklet-container" id="pdf-booklet-container">
-                <div class="pdf-page-wrapper left-page">
-                    <canvas id="pdf-canvas-left"></canvas>
-                </div>
-                <div class="pdf-page-wrapper right-page">
-                    <canvas id="pdf-canvas-right"></canvas>
-                </div>
-            </div>
-
-            <button class="pdf-nav-arrow arrow-right" id="pdf-next-arrow" aria-label="Next Page">&#9002;</button>
-        </div>
-
-        <!-- Bottom Toolbar -->
-        <div class="pdf-bottom-bar">
-            <!-- Left Group Controls -->
-            <div class="pdf-control-group group-left">
-                <button class="pdf-control-btn" id="pdf-zoom-out" title="Zoom Out">🔍−</button>
-                <button class="pdf-control-btn" id="pdf-zoom-in" title="Zoom In">🔍+</button>
-                <button class="pdf-control-btn" id="pdf-thumbnails" title="Toggle Thumbnails">㗊</button>
-                <button class="pdf-control-btn" id="pdf-autoplay" title="Auto Play">▶</button>
-                <button class="pdf-control-btn" id="pdf-sound" title="Sound Effect">🔊</button>
-            </div>
-
-            <!-- Center Group Navigation -->
-            <div class="pdf-control-group group-center">
-                <button class="pdf-control-btn" id="pdf-rotate" title="Rotate Page">↻</button>
-                <button class="pdf-control-btn" id="pdf-first" title="First Page">|◀</button>
-                <button class="pdf-control-btn" id="pdf-prev" title="Previous Page">◀</button>
-                
-                <div class="pdf-page-number-display">
-                    <input type="text" id="pdf-page-input" value="1/1" title="Go to page">
-                </div>
-
-                <button class="pdf-control-btn" id="pdf-next" title="Next Page">▶</button>
-                <button class="pdf-control-btn" id="pdf-last" title="Last Page">▶|</button>
-                <button class="pdf-control-btn" id="pdf-share" title="Share Link">📤</button>
-            </div>
-
-            <!-- Right Group Extras -->
-            <div class="pdf-control-group group-right">
-                <button class="pdf-control-btn" id="pdf-fullscreen" title="Toggle Fullscreen">⛶</button>
-                <button class="pdf-control-btn" id="pdf-email" title="Email Document">✉</button>
-                <button class="pdf-control-btn" id="pdf-text-select" title="Toggle Text Selection">T</button>
-            </div>
-        </div>
-    </div>
 
     <!-- Load PDF.js from CDN -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
@@ -848,6 +835,6 @@
         // Configure pdfjs-dist worker URL
         pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
     </script>
-    <script src="app.js"></script>
+    <script src="app.js?v=2"></script>
 </body>
 </html>

@@ -284,10 +284,9 @@ document.addEventListener('DOMContentLoaded', () => {
         defaultBtn.click();
     }
 
-    // 7. Fullscreen PDF Booklet Viewer Controller
+    // 7. Embedded PDF Booklet Viewer Controller
     const pdfModal = document.getElementById('pdf-viewer-modal');
     const openPdfBtns = document.querySelectorAll('.open-pdf-btn');
-    const closePdfBtn = document.getElementById('pdf-close-btn');
     const bookletContainer = document.getElementById('pdf-booklet-container');
 
     let pdfDoc = null;
@@ -532,48 +531,36 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
-    // Modal Trigger listeners
-    if (openPdfBtns.length > 0 && pdfModal) {
+    // Function to load and render PDF booklet inline
+    function initPdfBooklet(pdfPath = 'assets/brochure.pdf') {
+        if (!pdfDoc) {
+            pdfjsLib.getDocument({
+                url: pdfPath,
+                disableRange: true,
+                disableStream: true,
+                disableAutoFetch: true
+            }).promise.then(doc => {
+                pdfDoc = doc;
+                buildSearchIndex();
+                renderPages();
+            }).catch(err => {
+                console.error('Could not render document brochure:', err);
+            });
+        } else {
+            renderPages();
+        }
+    }
+
+    // Scroll to booklet section trigger listeners
+    if (openPdfBtns.length > 0) {
         openPdfBtns.forEach(btn => {
             btn.addEventListener('click', (e) => {
                 e.preventDefault();
-                pdfModal.classList.add('open');
-                document.body.style.overflow = 'hidden'; // Stop background scrolling
-
-                // Load and build booklet structure
-                const pdfPath = btn.getAttribute('data-pdf') || 'assets/brochure.pdf';
-                if (!pdfDoc) {
-                    pdfjsLib.getDocument({
-                        url: pdfPath,
-                        disableRange: true,
-                        disableStream: true,
-                        disableAutoFetch: true
-                    }).promise.then(doc => {
-                        pdfDoc = doc;
-                        buildSearchIndex();
-                        renderPages();
-                    }).catch(err => {
-                        alert('Could not render document brochure. Check if assets/brochure.pdf is loaded.');
-                        console.error(err);
-                    });
-                } else {
-                    renderPages();
+                const bookletSection = document.getElementById('booklet-section');
+                if (bookletSection) {
+                    bookletSection.scrollIntoView({ behavior: 'smooth' });
                 }
             });
-        });
-    }
-
-    if (closePdfBtn && pdfModal) {
-        closePdfBtn.addEventListener('click', () => {
-            pdfModal.classList.remove('open');
-            document.body.style.overflow = '';
-            
-            // Stop Autoplay if running
-            if (autoplayInterval) {
-                clearInterval(autoplayInterval);
-                autoplayInterval = null;
-                document.getElementById('pdf-autoplay').textContent = '▶';
-            }
         });
     }
 
@@ -673,15 +660,18 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // Keyboard navigation
+    // Keyboard navigation (only active when booklet is visible in viewport)
     document.addEventListener('keydown', (e) => {
-        if (!pdfModal || !pdfModal.classList.contains('open')) return;
+        if (!pdfDoc || !pdfModal) return;
+        
+        const rect = pdfModal.getBoundingClientRect();
+        const isVisible = rect.top < window.innerHeight && rect.bottom > 0;
+        if (!isVisible) return;
+
         if (e.key === 'ArrowLeft') {
             goToPrevPages();
         } else if (e.key === 'ArrowRight') {
             goToNextPages();
-        } else if (e.key === 'Escape' && !document.fullscreenElement) {
-            closePdfBtn.click();
         }
     });
 
@@ -711,9 +701,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Resize recalculation trigger
     window.addEventListener('resize', () => {
-        if (pdfDoc && pdfModal.classList.contains('open')) {
+        if (pdfDoc) {
             renderPages();
         }
     });
+
+    // Auto-load booklet directly on page load
+    initPdfBooklet();
 });
 
